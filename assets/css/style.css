@@ -167,11 +167,121 @@ h1, h2, h3 { color: var(--navy); line-height: 1.35; letter-spacing: -0.02em; }
 @media (min-width: 768px) {
   .cards { grid-template-columns: repeat(3, 1fr); }
 }
-@media (min-width: 640px) {
-  .cards-5 { grid-template-columns: repeat(2, 1fr); }
+
+/* ===== 고민 체크 리스트 ===== */
+.check-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
 }
-@media (min-width: 900px) {
-  .cards-5 { grid-template-columns: repeat(3, 1fr); }
+.check-list li {
+  position: relative;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px 16px 48px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text);
+}
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background-color: var(--navy);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23fff' d='M6.2 11.4 2.8 8l1.1-1.1 2.3 2.3 5-5L12.3 5.3z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 12px 12px;
+}
+
+/* ===== 오시는 길 ===== */
+.address-main {
+  margin: 20px 0 12px !important;
+  color: var(--navy);
+  font-size: clamp(20px, 5.2vw, 32px);
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+}
+.address-sub {
+  margin: 0 0 22px !important;
+  color: var(--muted);
+  font-size: 15px;
+}
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 20px;
+}
+.btn-map {
+  padding: 13px 20px;
+  font-size: 15px;
+  text-align: center;
+}
+.btn-outline {
+  background: #fff;
+  color: var(--navy);
+  border: 1.5px solid var(--navy);
+}
+.btn-outline:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy);
+}
+.open-note {
+  margin: 0 0 10px !important;
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ===== 상담 신청 후 단계 ===== */
+.step-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.step-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.step-num {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 360px) {
+  .address-main { font-size: 18px; }
+  .btn-map { width: 100%; }
+  .hero h1 { font-size: 24px; }
 }
 
 /* ===== 폼 ===== */
